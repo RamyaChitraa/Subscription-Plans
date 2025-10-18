@@ -1,0 +1,66 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: #ff69b4;
+  color: #000;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 20px;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.plan-box {
+  background-color: #000;
+  color: #fff;
+  width: 220px;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.plan-price {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.plan-name {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.feature-list li {
+  margin: 10px 0;
+  color: #fff;
+  position: relative;
+  padding-left: 25px;
+}
+
+.feature-list li::before {
+  content: "●";
+  color: #5b1bca;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
